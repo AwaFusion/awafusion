@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="aboutTitle aboutDesc">
+  <title id="aboutTitle">AWA FUSION About Section - Quantum Technology Illustration</title>
+  <desc id="aboutDesc">Professional animated illustration showing quantum chemistry, atomic structures, and advanced technology integration</desc>
+  
+  <defs>
+    <!-- Professional color gradients - Light theme -->
+    <linearGradient id="bgGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fbff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f0f9ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff4eb;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Professional color gradients - Dark theme -->
+    <linearGradient id="bgGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#071423;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0a1e33;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2433;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Quantum blue gradient -->
+    <radialGradient id="quantumBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#0077cc;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#66b6ff;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#99ccff;stop-opacity:0.2" />
+    </radialGradient>
+    
+    <!-- Quantum blue dark -->
+    <radialGradient id="quantumBlueDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#66b6ff;stop-opacity:0.9" />
+      <stop offset="70%" style="stop-color:#99ccff;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#cce6ff;stop-opacity:0.3" />
+    </radialGradient>
+    
+    <!-- Energy orange gradient -->
+    <radialGradient id="energyOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff7a2d;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#ffad73;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#ffcc99;stop-opacity:0.2" />
+    </radialGradient>
+    
+    <!-- Energy orange dark -->
+    <radialGradient id="energyOrangeDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffad73;stop-opacity:0.9" />
+      <stop offset="70%" style="stop-color:#ffcc99;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#ffe6cc;stop-opacity:0.3" />
+    </radialGradient>
+    
+    <!-- Fusion gradient -->
+    <radialGradient id="fusionGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#0077cc;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#ff7a2d;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.1" />
+    </radialGradient>
+    
+    <!-- Fusion gradient dark -->
+    <radialGradient id="fusionGradDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#66b6ff;stop-opacity:0.7" />
+      <stop offset="50%" style="stop-color:#ffad73;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#e6f0f5;stop-opacity:0.2" />
+    </radialGradient>
+    
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Strong glow filter -->
+    <filter id="strongGlow">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Particle pattern -->
+    <pattern id="particlePattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="currentColor" opacity="0.3"/>
+    </pattern>
+    
+    <!-- CSS Animations and Theme Variables -->
+    <style>
+      <![CDATA[
+        :root {
+          --bg-gradient: url(#bgGradLight);
+          --quantum-grad: url(#quantumBlue);
+          --energy-grad: url(#energyOrange);
+          --fusion-grad: url(#fusionGrad);
+          --quantum-color: #0077cc;
+          --energy-color: #ff7a2d;
+          --particle-color: #0077cc;
+          --orbit-color: #66b6ff;
+        }
+        
+        [data-theme="dark"] {
+          --bg-gradient: url(#bgGradDark);
+          --quantum-grad: url(#quantumBlueDark);
+          --energy-grad: url(#energyOrangeDark);
+          --fusion-grad: url(#fusionGradDark);
+          --quantum-color: #66b6ff;
+          --energy-color: #ffad73;
+          --particle-color: #66b6ff;
+          --orbit-color: #99ccff;
+        }
+        
+        .bg-rect {
+          fill: var(--bg-gradient);
+        }
+        
+        .quantum-nucleus {
+          fill: var(--quantum-grad);
+          filter: url(#glow);
+        }
+        
+        .energy-core {
+          fill: var(--energy-grad);
+          filter: url(#glow);
+        }
+        
+        .fusion-core {
+          fill: var(--fusion-grad);
+          filter: url(#strongGlow);
+        }
+        
+        .electron {
+          fill: var(--quantum-color);
+          filter: url(#glow);
+        }
+        
+        .energy-particle {
+          fill: var(--energy-color);
+          filter: url(#glow);
+        }
+        
+        .orbit-path {
+          stroke: var(--orbit-color);
+          fill: none;
+          stroke-width: 1.5;
+          opacity: 0.4;
+        }
+        
+        .molecular-bond {
+          stroke: var(--quantum-color);
+          stroke-width: 2;
+          opacity: 0.6;
+        }
+        
+        .flow-line {
+          stroke: var(--quantum-color);
+          stroke-width: 2;
+          fill: none;
+          opacity: 0.5;
+        }
+        
+        .tech-circuit {
+          stroke: var(--energy-color);
+          stroke-width: 1.5;
+          fill: none;
+          opacity: 0.6;
+        }
+        
+        /* Animations */
+        @keyframes orbit {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+        }
+        
+        @keyframes orbitReverse {
+          from { transform: rotate(360deg); }
+          to { transform: rotate(0deg); }
+        }
+        
+        @keyframes pulse {
+          0%, 100% { opacity: 0.8; transform: scale(1); }
+          50% { opacity: 1; transform: scale(1.1); }
+        }
+        
+        @keyframes flow {
+          0% { stroke-dashoffset: 0; }
+          100% { stroke-dashoffset: 40; }
+        }
+        
+        @keyframes particleFloat {
+          0%, 100% { transform: translateY(0px); opacity: 0.6; }
+          50% { transform: translateY(-10px); opacity: 1; }
+        }
+        
+        @keyframes wave {
+          0%, 100% { transform: scaleY(1); opacity: 0.5; }
+          50% { transform: scaleY(1.2); opacity: 0.8; }
+        }
+        
+        .electron-orbit-1 {
+          animation: orbit 8s linear infinite;
+          transform-origin: 200px 180px;
+        }
+        
+        .electron-orbit-2 {
+          animation: orbitReverse 6s linear infinite;
+          transform-origin: 200px 180px;
+        }
+        
+        .electron-orbit-3 {
+          animation: orbit 10s linear infinite;
+          transform-origin: 200px 180px;
+        }
+        
+        .energy-orbit-1 {
+          animation: orbitReverse 7s linear infinite;
+          transform-origin: 600px 200px;
+        }
+        
+        .energy-orbit-2 {
+          animation: orbit 9s linear infinite;
+          transform-origin: 600px 200px;
+        }
+        
+        .energy-orbit-3 {
+          animation: orbitReverse 11s linear infinite;
+          transform-origin: 600px 200px;
+        }
+        
+        .center-orbit-1 {
+          animation: orbit 12s linear infinite;
+          transform-origin: 400px 260px;
+        }
+        
+        .center-orbit-2 {
+          animation: orbitReverse 15s linear infinite;
+          transform-origin: 400px 260px;
+        }
+        
+        .center-orbit-3 {
+          animation: orbit 18s linear infinite;
+          transform-origin: 400px 260px;
+        }
+        
+        .nucleus-pulse {
+          animation: pulse 3s ease-in-out infinite;
+        }
+        
+        .energy-pulse {
+          animation: pulse 2.5s ease-in-out infinite;
+        }
+        
+        .fusion-pulse {
+          animation: pulse 4s ease-in-out infinite;
+        }
+        
+        .flow-animated {
+          stroke-dasharray: 20 20;
+          animation: flow 2s linear infinite;
+        }
+        
+        .particle-float {
+          animation: particleFloat 3s ease-in-out infinite;
+        }
+        
+        .particle-float-delay {
+          animation: particleFloat 3s ease-in-out infinite;
+          animation-delay: 1s;
+        }
+        
+        .wave-animation {
+          animation: wave 2s ease-in-out infinite;
+        }
+        
+        .wave-animation-delay {
+          animation: wave 2s ease-in-out infinite;
+          animation-delay: 1s;
+        }
+      ]]>
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect class="bg-rect" width="800" height="520"/>
+  
+  <!-- Left side: Quantum/Atomic Structure -->
+  <g id="quantum-structure" opacity="0.9">
+    <!-- Main atomic nucleus -->
+    <circle class="quantum-nucleus nucleus-pulse" cx="200" cy="180" r="25"/>
+    <circle class="quantum-nucleus" cx="200" cy="180" r="18" opacity="0.7"/>
+    <circle class="quantum-nucleus" cx="200" cy="180" r="12" opacity="0.5"/>
+    
+    <!-- Electron orbits -->
+    <g class="electron-orbit-1">
+      <circle class="electron" cx="200" cy="140" r="4"/>
+    </g>
+    <g class="electron-orbit-2">
+      <circle class="electron" cx="240" cy="180" r="4"/>
+    </g>
+    <g class="electron-orbit-3">
+      <circle class="electron" cx="200" cy="220" r="4"/>
+    </g>
+    
+    <!-- Orbit paths -->
+    <ellipse class="orbit-path" cx="200" cy="180" rx="40" ry="40"/>
+    <ellipse class="orbit-path" cx="200" cy="180" rx="60" ry="60"/>
+    <ellipse class="orbit-path" cx="200" cy="180" rx="80" ry="80"/>
+    
+    <!-- Additional electrons on orbits -->
+    <g class="electron-orbit-1">
+      <circle class="electron particle-float" cx="200" cy="100" r="3" opacity="0.8"/>
+    </g>
+    <g class="electron-orbit-2">
+      <circle class="electron particle-float-delay" cx="260" cy="180" r="3" opacity="0.8"/>
+    </g>
+    <g class="electron-orbit-3">
+      <circle class="electron particle-float" cx="200" cy="260" r="3" opacity="0.8"/>
+    </g>
+    
+    <!-- Molecular structure (H2O-like) -->
+    <g id="molecule" transform="translate(120, 320)">
+      <!-- Central atom -->
+      <circle class="quantum-nucleus nucleus-pulse" cx="40" cy="40" r="12"/>
+      <!-- Bonded atoms -->
+      <circle class="quantum-nucleus" cx="20" cy="20" r="8"/>
+      <circle class="quantum-nucleus" cx="60" cy="20" r="8"/>
+      <!-- Bonds -->
+      <line class="molecular-bond" x1="40" y1="40" x2="20" y2="20"/>
+      <line class="molecular-bond" x1="40" y1="40" x2="60" y2="20"/>
+    </g>
+    
+    <!-- Quantum wave patterns -->
+    <path class="flow-line flow-animated" d="M 80 280 Q 120 260, 160 280 Q 200 300, 240 280" stroke-width="2"/>
+    <path class="flow-line flow-animated" d="M 100 320 Q 140 300, 180 320 Q 220 340, 260 320" stroke-width="1.5" style="animation-delay: 0.5s;"/>
+  </g>
+  
+  <!-- Right side: Energy/Technology Structure -->
+  <g id="energy-structure" opacity="0.9">
+    <!-- Energy core -->
+    <circle class="energy-core energy-pulse" cx="600" cy="200" r="28"/>
+    <circle class="energy-core" cx="600" cy="200" r="20" opacity="0.7"/>
+    <circle class="energy-core" cx="600" cy="200" r="14" opacity="0.5"/>
+    
+    <!-- Energy particle orbits -->
+    <g class="energy-orbit-1">
+      <circle class="energy-particle" cx="600" cy="160" r="5"/>
+    </g>
+    <g class="energy-orbit-2">
+      <circle class="energy-particle" cx="640" cy="200" r="5"/>
+    </g>
+    <g class="energy-orbit-3">
+      <circle class="energy-particle" cx="600" cy="240" r="5"/>
+    </g>
+    
+    <!-- Orbit paths -->
+    <ellipse class="orbit-path" cx="600" cy="200" rx="40" ry="40" style="stroke: var(--energy-color);"/>
+    <ellipse class="orbit-path" cx="600" cy="200" rx="60" ry="60" style="stroke: var(--energy-color);"/>
+    <ellipse class="orbit-path" cx="600" cy="200" rx="80" ry="80" style="stroke: var(--energy-color);"/>
+    
+    <!-- Additional energy particles -->
+    <g class="energy-orbit-1">
+      <circle class="energy-particle particle-float" cx="600" cy="120" r="4" opacity="0.8"/>
+    </g>
+    <g class="energy-orbit-2">
+      <circle class="energy-particle particle-float-delay" cx="680" cy="200" r="4" opacity="0.8"/>
+    </g>
+    <g class="energy-orbit-3">
+      <circle class="energy-particle particle-float" cx="600" cy="280" r="4" opacity="0.8"/>
+    </g>
+    
+    <!-- Technology circuit patterns -->
+    <g id="circuit" transform="translate(520, 320)">
+      <polyline class="tech-circuit flow-animated" points="0,40 20,40 20,20 40,20 40,40 60,40" stroke-width="2"/>
+      <polyline class="tech-circuit flow-animated" points="80,40 100,40 100,20 120,20 120,40 140,40" stroke-width="2" style="animation-delay: 0.3s;"/>
+      <circle cx="20" cy="40" r="3" fill="var(--energy-color)" opacity="0.8"/>
+      <circle cx="60" cy="40" r="3" fill="var(--energy-color)" opacity="0.8"/>
+      <circle cx="100" cy="40" r="3" fill="var(--energy-color)" opacity="0.8"/>
+      <circle cx="140" cy="40" r="3" fill="var(--energy-color)" opacity="0.8"/>
+    </g>
+    
+    <!-- Data flow waves -->
+    <path class="flow-line flow-animated" d="M 520 280 Q 560 260, 600 280 Q 640 300, 680 280" stroke-width="2" style="stroke: var(--energy-color);"/>
+    <path class="flow-line flow-animated" d="M 540 320 Q 580 300, 620 320 Q 660 340, 700 320" stroke-width="1.5" style="stroke: var(--energy-color); animation-delay: 0.5s;"/>
+  </g>
+  
+  <!-- Center: Fusion Core -->
+  <g id="fusion-core" opacity="0.95">
+    <!-- Main fusion nucleus -->
+    <circle class="fusion-core fusion-pulse" cx="400" cy="260" r="35"/>
+    <circle class="fusion-core" cx="400" cy="260" r="28" opacity="0.7"/>
+    <circle class="fusion-core" cx="400" cy="260" r="20" opacity="0.5"/>
+    
+    <!-- Fusion orbits -->
+    <g class="center-orbit-1">
+      <circle class="electron" cx="400" cy="220" r="5"/>
+      <circle class="energy-particle" cx="440" cy="260" r="5"/>
+    </g>
+    <g class="center-orbit-2">
+      <circle class="electron" cx="400" cy="300" r="5"/>
+      <circle class="energy-particle" cx="360" cy="260" r="5"/>
+    </g>
+    <g class="center-orbit-3">
+      <circle class="electron particle-float" cx="420" cy="240" r="4" opacity="0.9"/>
+      <circle class="energy-particle particle-float-delay" cx="380" cy="280" r="4" opacity="0.9"/>
+    </g>
+    
+    <!-- Orbit paths -->
+    <ellipse class="orbit-path" cx="400" cy="260" rx="40" ry="40" style="stroke: var(--quantum-color);"/>
+    <ellipse class="orbit-path" cx="400" cy="260" rx="60" ry="60" style="stroke: var(--energy-color);"/>
+    <ellipse class="orbit-path" cx="400" cy="260" rx="80" ry="80" style="stroke: var(--quantum-color);"/>
+    
+    <!-- Connecting energy flows -->
+    <path class="flow-line flow-animated" d="M 240 180 Q 300 200, 360 240" stroke-width="2.5" style="stroke: var(--quantum-color);"/>
+    <path class="flow-line flow-animated" d="M 560 200 Q 500 220, 440 240" stroke-width="2.5" style="stroke: var(--energy-color); animation-delay: 0.3s;"/>
+    
+    <!-- Quantum wave interference patterns -->
+    <g opacity="0.4">
+      <path class="flow-line wave-animation" d="M 350 200 Q 400 180, 450 200" stroke-width="1.5" style="stroke: var(--quantum-color);"/>
+      <path class="flow-line wave-animation-delay" d="M 350 320 Q 400 340, 450 320" stroke-width="1.5" style="stroke: var(--energy-color);"/>
+    </g>
+  </g>
+  
+  <!-- Flowing particles throughout -->
+  <g id="ambient-particles" opacity="0.6">
+    <circle class="electron particle-float" cx="150" cy="100" r="2" opacity="0.7"/>
+    <circle class="energy-particle particle-float-delay" cx="650" cy="120" r="2" opacity="0.7"/>
+    <circle class="electron particle-float" cx="180" cy="400" r="2" opacity="0.7"/>
+    <circle class="energy-particle particle-float" cx="620" cy="380" r="2" opacity="0.7"/>
+    <circle class="electron particle-float-delay" cx="300" cy="140" r="2" opacity="0.7"/>
+    <circle class="energy-particle particle-float" cx="500" cy="140" r="2" opacity="0.7"/>
+    <circle class="electron particle-float" cx="320" cy="400" r="2" opacity="0.7"/>
+    <circle class="energy-particle particle-float-delay" cx="480" cy="400" r="2" opacity="0.7"/>
+  </g>
+  
+  <!-- Chemical structure representation (bottom center) -->
+  <g id="chemical-structure" transform="translate(350, 420)" opacity="0.7">
+    <!-- Central carbon-like atom -->
+    <circle class="quantum-nucleus" cx="50" cy="30" r="10"/>
+    <!-- Bonded atoms -->
+    <circle class="quantum-nucleus" cx="30" cy="20" r="7"/>
+    <circle class="quantum-nucleus" cx="70" cy="20" r="7"/>
+    <circle class="quantum-nucleus" cx="50" cy="10" r="7"/>
+    <circle class="energy-core" cx="50" cy="50" r="7"/>
+    <!-- Bonds -->
+    <line class="molecular-bond" x1="50" y1="30" x2="30" y2="20"/>
+    <line class="molecular-bond" x1="50" y1="30" x2="70" y2="20"/>
+    <line class="molecular-bond" x1="50" y1="30" x2="50" y2="10"/>
+    <line class="molecular-bond" x1="50" y1="30" x2="50" y2="50" style="stroke: var(--energy-color);"/>
+  </g>
+</svg>

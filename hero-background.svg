@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">AWA FUSION Professional Hero Background</title>
+  <desc id="heroDesc">Abstract gradient background with flowing shapes representing fusion of nature and technology</desc>
+  
+  <defs>
+    <!-- Main background gradient - light theme -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0077CC;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#005599;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF7A2D;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Main background gradient - dark theme -->
+    <linearGradient id="bgGradientDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a4d80;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a5f8f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cc5522;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Overlay gradient - light theme -->
+    <radialGradient id="overlayGradient" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.3" />
+    </radialGradient>
+    
+    <!-- Overlay gradient - dark theme -->
+    <radialGradient id="overlayGradientDark" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.05" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.5" />
+    </radialGradient>
+    
+    <!-- Flow gradient for organic shapes - light theme -->
+    <linearGradient id="flowGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#66b6ff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffad73;stop-opacity:0.2" />
+    </linearGradient>
+    
+    <!-- Flow gradient for organic shapes - dark theme -->
+    <linearGradient id="flowGradient1Dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#99ccff;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#ffcc99;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Flow gradient 2 - light theme -->
+    <linearGradient id="flowGradient2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffad73;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#66b6ff;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Flow gradient 2 - dark theme -->
+    <linearGradient id="flowGradient2Dark" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffcc99;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#99ccff;stop-opacity:0.4" />
+    </linearGradient>
+    
+    <!-- Grid pattern for tech feel - light theme -->
+    <pattern id="gridPattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="40" height="40" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.1"/>
+    </pattern>
+    
+    <!-- Grid pattern for tech feel - dark theme -->
+    <pattern id="gridPatternDark" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="40" height="40" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.15"/>
+    </pattern>
+    
+    <!-- CSS for theme switching -->
+    <style>
+      :root {
+        --bg-gradient: url(#bgGradient);
+        --overlay-gradient: url(#overlayGradient);
+        --flow-gradient-1: url(#flowGradient1);
+        --flow-gradient-2: url(#flowGradient2);
+        --grid-pattern: url(#gridPattern);
+        --shape-stroke: #ffffff;
+        --particle-color: #ffffff;
+      }
+      
+      [data-theme="dark"] {
+        --bg-gradient: url(#bgGradientDark);
+        --overlay-gradient: url(#overlayGradientDark);
+        --flow-gradient-1: url(#flowGradient1Dark);
+        --flow-gradient-2: url(#flowGradient2Dark);
+        --grid-pattern: url(#gridPatternDark);
+        --shape-stroke: #e6f0f5;
+        --particle-color: #e6f0f5;
+      }
+      
+      .bg-rect { fill: var(--bg-gradient); }
+      .grid-rect { fill: var(--grid-pattern); }
+      .overlay-rect { fill: var(--overlay-gradient); }
+      .flow-shape-1 { fill: var(--flow-gradient-1); }
+      .flow-shape-2 { fill: var(--flow-gradient-2); }
+      .shape-stroke { stroke: var(--shape-stroke); }
+      .particle { fill: var(--particle-color); }
+    </style>
+  </defs>
+  
+  <!-- Main background -->
+  <rect class="bg-rect" width="1920" height="1080"/>
+  
+  <!-- Tech grid overlay -->
+  <rect class="grid-rect" width="1920" height="1080"/>
+  
+  <!-- Organic flowing shapes representing nature -->
+  <path class="flow-shape-1" d="M0,540 Q320,400 640,540 T1280,540 Q1600,400 1920,540 L1920,1080 L0,1080 Z" opacity="0.6"/>
+  
+  <path class="flow-shape-2" d="M0,720 Q480,580 960,720 T1920,720 L1920,1080 L0,1080 Z" opacity="0.5"/>
+  
+  <!-- Geometric shapes representing technology -->
+  <g opacity="0.15">
+    <!-- Hexagons -->
+    <polygon points="200,200 250,230 250,290 200,320 150,290 150,230" 
+             class="shape-stroke" stroke-width="2" fill="none"/>
+    <polygon points="1720,800 1770,830 1770,890 1720,920 1670,890 1670,830" 
+             class="shape-stroke" stroke-width="2" fill="none"/>
+    
+    <!-- Circles -->
+    <circle cx="1500" cy="200" r="80" class="shape-stroke" stroke-width="2" fill="none"/>
+    <circle cx="1500" cy="200" r="60" class="shape-stroke" stroke-width="1" fill="none"/>
+    <circle cx="1500" cy="200" r="40" class="shape-stroke" stroke-width="1" fill="none"/>
+    
+    <!-- Triangles -->
+    <polygon points="400,800 480,920 320,920" class="shape-stroke" stroke-width="2" fill="none"/>
+    <polygon points="1200,150 1280,270 1120,270" class="shape-stroke" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Connecting lines representing fusion -->
+  <g opacity="0.2">
+    <line x1="200" y1="260" x2="1500" y2="200" class="shape-stroke" stroke-width="1"/>
+    <line x1="1500" y1="200" x2="1720" y2="860" class="shape-stroke" stroke-width="1"/>
+    <line x1="1720" y1="860" x2="400" y2="860" class="shape-stroke" stroke-width="1"/>
+    <line x1="400" y1="860" x2="200" y2="260" class="shape-stroke" stroke-width="1"/>
+  </g>
+  
+  <!-- Overlay for text readability -->
+  <rect class="overlay-rect" width="1920" height="1080"/>
+  
+  <!-- Subtle particle effects -->
+  <g opacity="0.3">
+    <circle class="particle" cx="300" cy="150" r="2"/>
+    <circle class="particle" cx="600" cy="250" r="3"/>
+    <circle class="particle" cx="900" cy="180" r="2"/>
+    <circle class="particle" cx="1200" cy="320" r="2"/>
+    <circle class="particle" cx="1500" cy="280" r="3"/>
+    <circle class="particle" cx="1800" cy="200" r="2"/>
+    <circle class="particle" cx="250" cy="750" r="2"/>
+    <circle class="particle" cx="550" cy="850" r="3"/>
+    <circle class="particle" cx="850" cy="780" r="2"/>
+    <circle class="particle" cx="1150" cy="820" r="2"/>
+    <circle class="particle" cx="1450" cy="750" r="3"/>
+    <circle class="particle" cx="1750" cy="800" r="2"/>
+  </g>
+</svg>

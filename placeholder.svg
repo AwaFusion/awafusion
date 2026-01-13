@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="phTitle phDesc">
+  <title id="phTitle">Image placeholder</title>
+  <desc id="phDesc">Placeholder graphic showing abstract shapes for the AWA FUSION site</desc>
+  <defs>
+    <linearGradient id="phg" x1="0" x2="1">
+      <stop offset="0" stop-color="#e6f7ff"/>
+      <stop offset="1" stop-color="#fff4eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#phg)"/>
+  <g fill="#cde8ff" opacity="0.9">
+    <circle cx="200" cy="150" r="80"/>
+    <rect x="380" y="80" width="260" height="140" rx="18"/>
+  </g>
+  <g fill="#ffd8bf" opacity="0.9">
+    <circle cx="540" cy="360" r="80"/>
+    <rect x="80" y="320" width="220" height="120" rx="18"/>
+  </g>
+</svg>

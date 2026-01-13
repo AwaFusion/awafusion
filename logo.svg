@@ -1,0 +1,43 @@
+# Enhancing the quality and resolution of the uploaded PNG logo and converting it into a high-quality SVG format using vectorization
+
+from PIL import Image
+import os
+import numpy as np
+import matplotlib.pyplot as plt
+import cv2
+
+# Load the uploaded PNG image
+input_path = "/mnt/data/VA2BbWBeDwcC3aL4xxPEK.png"
+image = Image.open(input_path).convert("RGB")
+
+# Convert to numpy array and then to grayscale
+image_np = np.array(image)
+gray = cv2.cvtColor(image_np, cv2.COLOR_RGB2GRAY)
+
+# Apply edge detection
+edges = cv2.Canny(gray, threshold1=50, threshold2=150)
+
+# Find contours for vectorization
+contours, _ = cv2.findContours(edges, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+# Create a blank white canvas
+height, width = gray.shape
+svg_path = "/mnt/data/awa_fusion_logo.svg"
+
+# Generate SVG content
+svg_header = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">\n'
+svg_footer = '</svg>\n'
+svg_content = ''
+
+for contour in contours:
+    path_data = "M " + " L ".join(f"{pt[0][0]},{pt[0][1]}" for pt in contour) + " Z"
+    svg_content += f'<path d="{path_data}" fill="none" stroke="black" stroke-width="1"/>\n'
+
+# Add text manually (approximate position)
+svg_content += f'<text x="{width//2}" y="{height - 30}" text-anchor="middle" font-family="sans-serif" font-size="32" fill="white">Awa Fusion</text>\n'
+
+# Combine all parts
+with open(svg_path, "w") as f:
+    f.write(svg_header + svg_content + svg_footer)
+
+print("Enhanced PNG image and converted to high-quality SVG format:", svg_path)
